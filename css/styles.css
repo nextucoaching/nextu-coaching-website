@@ -1469,8 +1469,8 @@ button, input, select {
 
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
 }
 
 .gallery-card {
@@ -1483,6 +1483,15 @@ button, input, select {
 
 .gallery-card__media {
   position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: var(--blue-50);
+}
+
+.gallery-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .gallery-card__tag {
